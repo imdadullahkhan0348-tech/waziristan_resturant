@@ -1,0 +1,303 @@
+
+        /* navbar css  */
+        .custom-navbar{
+            background-color: transparent;
+            transition: all 0.4 ease;
+            padding: 15px 0;
+        }
+        .custom-navbar.scrolled{
+            background-color: blue;
+            padding: 10px 0px;
+        }
+        .navbar-brand{
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .nav-link{
+            color: #ffffff !important;
+            margin: 0 8px;
+        }
+        .nav-link:hover{
+            color: yellow !important;
+
+        }
+        .welcome{
+           height: 100px;
+           padding-top: 100px;
+        }
+        /* end navbr css  */
+
+        /* hero section css  */
+        .hero-section{
+           min-height: 100vh;               /* Full screen height */
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("../img/banerhd.jfif") center/cover no-repeat;
+    color: #ffffff;
+        }
+        .hero-title{
+            font-size: 48px;
+            opacity: 0;
+            font-weight: bold;
+        }
+        .hero-desc{
+            font-size: 24px;
+            margin: 20px 0;
+            opacity: 0;
+        }
+        .hero-image img{
+           border-radius: 20px;
+           max-height: 400px;
+           /* opacity: 0; */
+        }
+        /* end of hero css  */
+        /* start of about css  */
+        .about-section{
+            background-color: #f8f9f8;
+        }
+        .about-image img{
+            opacity: 0;
+
+        }
+        .about-title{
+            font-size: 34px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            opacity: 0;
+
+        }
+        .about-desc{
+            font-size: 16px;
+            color: #555;
+            opacity: 0 ;
+        }
+        .about-list{
+            list-style: none;
+            padding: 0;
+
+        }
+        .about-list li{
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        /* end of css of about css  */
+        .menu-section{
+            background-color: #ffffff;
+        }
+        .card-menu{
+            border: none;
+            box-shadow: 0 5px 15px rgb(0,0,0,0.6);
+            transition: transform 0.3s ease;
+            opacity: 0;
+        }
+        .card-menu:hover{
+            transform: translateY(-10px);
+        }
+        .price{
+            font-size: 18px ;
+            font-weight: bold;
+            margin: 1opx 0;
+        }
+        /* features css area  */
+        .Features-section{
+            background-color: #f8f8f8;
+        }
+        .feature-box{
+            background-color: #ffffff;
+            padding: 20px 30px;
+            border-radius: 12px;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            transition: transform  0.3s ease;
+            opacity: 0 ;
+
+        }
+        .feature-box:hover{
+            transform: translateY(-10px);
+        }
+        .feature-icon{
+            font-size: 40px;
+            color: #ffc107;
+            margin-bottom: 15px;
+        }
+        .Features-title{
+            font-size: 34px;
+            font-weight: bold;
+ 
+        }
+        /* features css end area  */
+        /* footer area css start  */
+          .footer-section {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    padding: 50px 0 20px;
+    position: relative;
+}
+
+.footer-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+/* Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ffc107;
+}
+
+/* Social icons */
+.social-icons a {
+    color: #ffffff;
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.social-icons a:hover {
+    color: #ffc107;
+}
+
+/* Back to top */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #ffc107;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    font-size: 18px;
+    display: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+/* Copyright */
+.copyright-text {
+    font-size: 14px;
+    color: #aaaaaa;
+}
+        /* end of footer css */
+
+
+/* gallery css area  */
+    .gallery-hero{
+        margin: 14px ;
+        padding: 15px 0;
+        background-color: rgb(238, 247, 247);
+    }
+     .gallery-img{
+                    cursor: pointer;
+                    border-radius: 8px;
+                    transition: transform  0.3s;
+                }
+                .gallery-img:hover{
+                    transform: scale(1.05);
+                }
+            .img-popup{
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+        .img-popup img{
+           position: fixed;
+           top: 100px;
+           left: 250px;
+            max-width: 80%;
+            border-radius: 10px;
+        }
+        .close-btn{
+            position: fixed;
+            top: 30px;
+            right: 40px;
+            font-size: 40px;
+            color: white;
+            cursor: pointer;
+
+        }
+/* end of css of gallery */
+/* this is css of admin pannel */
+    #sidbar{
+        width: 300px;
+        height: 100hv;
+        background-color: #1f2937;
+        color: white;
+        position:fixed;
+        transition: 0.3s;
+    }
+    .sidbar-name{
+                background-color: #1f2937;
+
+    }
+    #sidbar ul{
+    list-style: none;
+    padding: 0;
+    }
+    #sidbar ul li{
+        padding: 20px 15px;
+    }
+    #sidebar ul li a{
+        color: #cbd5e1;
+        text-decoration: none;
+        display: block;
+    }
+    .li-a{
+        color: #cbd5e1;
+        
+    }
+    #sidebar ul li a i{
+        margin-right: 10px;
+    }
+     #sidbar ul li:hover{
+        background: #374151;
+     }
+     .active{
+        background: #2563eb;
+     }
+     #sidbar.collapsed{
+        width:10%;
+     }
+     #sidbar.collapsed span{
+        display: none;
+     }
+     #content{
+        margin-left: -3px;
+        transition: 0.3s;
+     }
+     #sidbar.collapsed + #content{
+     margin-left: 80px;
+    }
+    .profile-img{
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+    }
+
+
+
+
+
+   
